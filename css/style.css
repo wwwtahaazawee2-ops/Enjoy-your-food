@@ -1,0 +1,99 @@
+html{
+   scroll-behavior: smooth;
+}
+body {
+      font-family: 'Tahoma', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff8f0;
+       
+    }
+    .home1{
+      background: linear-gradient(to right, #fff3e0, #ffe0cc);
+       padding: 60px 20px;
+        text-align: center;
+         font-family: 'Tahoma', sans-serif;
+    }
+    header {
+      background-color: #ff3c00;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #ff3c00;
+    }
+    section {
+      padding: 40px;
+      text-align: center;
+     
+    }
+    .category {
+      margin-bottom: 60px;
+      
+    }
+    .item {
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: center;
+      margin: 20px 0;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+      padding: 20px;
+    }
+    .item img {
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+      margin-left: 20px;
+    }
+    .item-description {
+      text-align: right;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 500px;
+      box-shadow: 0 0 10px #ccc;
+      border-radius: 10px;
+      text-align: right;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #e2c7be;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e63600;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+   
+

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مطعم السرعة</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>مطعم السرعة</h1>
+    <p>ألذ الوجبات السريعة في المدينة!</p>
+  </header>
+
+  <nav>
+    <a href="#burgers">البرغر</a>
+    <a href="#pizza">البيتزا</a>
+    <a href="#sides">المقبلات</a>
+    <a href="#drinks">المشروبات</a>
+    <a href="#offers">العروض</a>
+    <a href="#order">طلب وجبة</a>
+    <a href="#reservation">حجز طاولة</a>
+    <a href="./contact.html">اتصل بنا</a>
+  </nav>
+<section class="home1" id="about" >
+  <div style="max-width: 900px; margin: auto;">
+    <h2 style="color: #ff3c00; font-size: 36px; margin-bottom: 20px;">من نحن</h2>
+    <p style="font-size: 20px; line-height: 1.9; color: #333;">
+      مطعم <strong>السرعة</strong> هو أكثر من مجرد مكان لتناول الطعام، إنه تجربة فريدة تجمع بين الطعم الرائع، الخدمة السريعة، والأجواء المريحة. تأسس مطعمنا في قلب مدينة حمص ليكون وجهة محبوبة لعشاق الوجبات السريعة الطازجة والمحضّرة بعناية.
+      <br><br>
+      نحن نؤمن بأن كل وجبة يجب أن تُحضّر بحب، وأن كل زبون يستحق لحظة مميزة. نقدم لكم مجموعة متنوعة من البرغر، البيتزا، المقبلات، والمشروبات التي ترضي جميع الأذواق.
+    </p>
+    <img src="./imags/f1299e145837027.Y3JvcCwxMDYwLDgyOSwxNzAsMTIwMQ.png" alt="واجهة المطعم" style="margin-top: 40px; border-radius: 15px; box-shadow: 0 0 15px rgba(0,0,0,0.2); max-width: 100%;">
+  </div>
+</section>
+  
+  <section id="burgers" class="category">
+    <h2>🍔 البرغر</h2>
+    <div class="item">
+      <img src="./imags/برجر كلاسيكي دجاج.jpg" alt="برغر كلاسيك">
+      <div class="item-description">
+        <h3>برغر كلاسيك</h3>
+        <p>لحم مشوي، جبنة، خس، طماطم، صوص خاص داخل خبز طري.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pizza" class="category">
+    <h2>🍕 البيتزا</h2>
+    <div class="item">
+      <img src="./imags/بيتزا.jpg" alt="بيتزا مارغريتا">
+      <div class="item-description">
+        <h3>بيتزا مارغريتا</h3>
+        <p>صلصة طماطم طازجة, عجينة بيتزا رقيقة,جبنة موتزاريلا,- أوراق الريحان الطازجة,رشة زيت زيتون</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sides" class="category">
+    <h2>🍟 المقبلات</h2>
+    <div class="item">
+      <img src="./imags/top-view-delicious-fries-sauce.jpg" alt="بطاطا مقلية">
+      <div class="item-description">
+        <h3>بطاطا مقلية</h3>
+        <p>بطاطا ذهبية مقرمشة تقدم مع صوصات متنوعة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="drinks" class="category">
+    <h2>🥤 المشروبات</h2>
+    <div class="item">
+      <img src="./imags/vertical-view-vitamin-source-cut-chopped-whole-fresh-oranges-juice-gray-background.jpg" alt="عصير برتقال">
+      <div class="item-description">
+        <h3>عصير برتقال طبيعي</h3>
+        <p>عصير طازج محضر من برتقال طبيعي 100%.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="offers">
+    <h2>🎁 العروض الأسبوعية</h2>
+    <p>كل يوم جمعة: اشترِ وجبتين واحصل على الثالثة مجانًا!</p>
+    <p>كل ثلاثاء: خصم 20% على جميع أنواع البيتزا!</p>
+    <p>وجبة الأطفال مع لعبة مجانية طوال الأسبوع!</p>
+  </section>
+
+  
+  <section id="order">
+    <h2>🛒 اطلب وجبتك الآن</h2>
+    <form>
+      <label>الاسم الكامل:</label>
+      <input type="text" placeholder="أدخل اسمك">
+
+      <label>اختر نوع الوجبة:</label>
+      <select>
+        <option>برغر كلاسيك</option>
+        <option>بيتزا مارغريتا</option>
+        <option>بطاطا مقلية</option>
+        <option>عصير برتقال</option>
+      </select>
+
+      <label>ملاحظات إضافية:</label>
+      <textarea placeholder="هل ترغب بإضافة أو إزالة مكونات؟"></textarea>
+
+      <button type="submit">إرسال الطلب</button>
+    </form>
+  </section>
+
+  
+  <section id="reservation">
+    <h2>📅 احجز طاولتك</h2>
+    <form>
+      <label>الاسم الكامل:</label>
+      <input type="text" placeholder="أدخل اسمك">
+
+      <label>عدد الأشخاص:</label>
+      <input type="number" min="1" max="20">
+
+      <label>تاريخ الحجز:</label>
+      <input type="date">
+
+      <label>الوقت:</label>
+      <input type="time">
+
+      <button type="submit">إرسال الحجز</button>
+    </form>
+  </section>
+
+  
+  <footer>
+    <p >   مطعم السرعة</p>
+  </footer>
+
+</body>
+</html>
